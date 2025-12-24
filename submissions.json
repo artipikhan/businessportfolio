@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1764958394693,
+    "name": "arti",
+    "email": "arti@gmail.com",
+    "subject": "cs",
+    "message": "hellooo",
+    "timestamp": "2025-12-05T18:13:14.648Z",
+    "createdAt": "2025-12-05T18:13:14.693Z"
+  },
+  {
+    "id": 1764958859518,
+    "name": "arti",
+    "email": "pikhancs@gmail.com",
+    "subject": "cse",
+    "message": "hiiii",
+    "timestamp": "2025-12-05T18:20:59.511Z",
+    "createdAt": "2025-12-05T18:20:59.518Z"
+  },
+  {
+    "id": 1765730690115,
+    "name": "ovhay",
+    "email": "ovhaykumar00@gmail.com",
+    "subject": "maths",
+    "message": "hi",
+    "timestamp": "2025-12-14T16:44:50.058Z",
+    "createdAt": "2025-12-14T16:44:50.115Z"
+  },
+  {
+    "id": 1765739665242,
+    "name": "osheen",
+    "email": "osheen@gmail.com",
+    "subject": "dsa",
+    "message": "hii how are you",
+    "timestamp": "2025-12-14T19:14:25.212Z",
+    "createdAt": "2025-12-14T19:14:25.242Z"
+  }
+]
